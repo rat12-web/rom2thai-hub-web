@@ -1,6 +1,6 @@
 {
-  "week": "2026-W47",
-  "verified_at": "2026-11-16T01:06:09.844470+00:00",
-  "source_commit": "0bc1b9c9a4af9f6b0b9f4996eac0855dd2f83581",
+  "week": "2026-W48",
+  "verified_at": "2026-11-23T03:07:44.268517+00:00",
+  "source_commit": "20ad750b773ae553e9584e28e5fa00969b2a22e4",
   "reason": "Successful read/export; weekly activity prevents idle schedule expiry"
 }
